@@ -1,70 +1,83 @@
-# Airport Management System
+# ✈️ Airport Management System
 
-A Java-based web application for managing airport flight bookings and admin flight operations.
+A clean and polished JSP/Servlet web application for airport flight booking, passenger management, and admin flight control.
 
-## Overview
+[![GitHub Repo](https://img.shields.io/badge/github-Airport_management_system-blue?logo=github)](https://github.com/Piyush-ouch/Airport_management_system.git)
+[![Java](https://img.shields.io/badge/Java-Servlets-green)](https://www.oracle.com/java/)
 
-This project is a JSP/Servlet web application designed to handle passenger login, registration, flight booking, booking history, and admin flight management.
+---
 
-## Key Features
+## 🚀 What This Project Does
 
-- User login and registration
-- Flight search and booking
-- Booking history for users
-- Admin dashboard with flight management and booking review
-- Logout support for both users and administrators
+This application allows passengers to register, log in, search flights, book seats, and view booking history. Administrators can log in separately, add flights, and review booking records.
 
-## Pages Included
+## 🌟 Core Features
 
-- `login.jsp` - User login page
-- `register.jsp` - User registration page
-- `dashboard.jsp` - User dashboard after login
-- `book.jsp` - Flight booking page
-- `history.jsp` - User booking history page
-- `adminlogin.jsp` - Admin login page
-- `admin_dashboard.jsp` - Admin dashboard
-- `add_flight.jsp` - Add a new flight record
-- `view_bookings.jsp` - View user bookings
+- ✅ User registration and login
+- ✅ Flight booking flow with seat selection
+- ✅ Booking history for passengers
+- ✅ Admin dashboard for managing flights and viewing bookings
+- ✅ Session-based authentication with login/logout support
+- ✅ Responsive JSP pages styled with simple CSS
 
-## Application Architecture
+## 📁 Included Pages
 
-- JSP pages provide the user interface
-- Servlets handle form submissions and session management
-- Database connection logic is located in `WEB-INF/classes/com/db/DBConnection.class`
-- Compiled servlet classes are stored in `WEB-INF/classes/com/db/`
+| Page | Purpose |
+|---|---|
+| `login.jsp` | Passenger login page |
+| `register.jsp` | New user registration |
+| `dashboard.jsp` | Passenger user dashboard |
+| `book.jsp` | Flight booking interface |
+| `history.jsp` | Passenger booking history |
+| `adminlogin.jsp` | Admin login page |
+| `admin_dashboard.jsp` | Admin control panel |
+| `add_flight.jsp` | Admin flight creation form |
+| `view_bookings.jsp` | Admin booking overview |
 
-## Deployment Instructions
+## 🧩 Architecture Overview
 
-1. Install Apache Tomcat (version 9 or 10 recommended).
-2. Copy this project folder into Tomcat's `webapps` directory.
-3. Start Tomcat and open the application in your browser:
+- JSP for the user-facing front end
+- Java Servlets for request handling and session control
+- Compiled servlet classes located in `WEB-INF/classes/com/db/`
+- Database connection managed by `DBConnection.class`
+
+## 🛠️ Run Locally with Tomcat
+
+1. Install Apache Tomcat 9 or 10.
+2. Copy the project folder into Tomcat's `webapps` directory.
+3. Start Tomcat.
+4. Open the app in your browser:
    - `http://localhost:8080/Airportmanagementsystem/login.jsp`
-4. Use the login page or admin login page to access the system.
 
-## Notes
+## 📌 Notes for Developers
 
-- This project appears to be deployed as a web application bundle with compiled servlet classes under `WEB-INF/classes`.
-- If you want to continue development, consider adding the source `.java` files and a proper Maven or Gradle build setup.
+- The current deployment contains compiled servlet classes under `WEB-INF/classes`.
+- For long-term development, add source Java files in a `src/` directory.
+- A Maven or Gradle build setup would make dependency and deployment management easier.
+- Consider adding a SQL schema file to define the database structure clearly.
 
-## GitHub Push Instructions
+## 💡 Improvements to Add
 
-1. Initialize the repository locally (already done if you run the next commands):
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit: add Airport Management System project"
-   ```
-2. Create a GitHub repository and copy its remote URL.
-3. Add the remote and push:
-   ```bash
-   git remote add origin <YOUR_GITHUB_REPO_URL>
-   git branch -M main
-   git push -u origin main
-   ```
+- Java source code under `src/`
+- Database schema / initialization script
+- Maven or Gradle project structure
+- Input validation and security hardening
+- User-friendly UI enhancements
 
-## Recommended Improvements
+## 📌 GitHub Repository
 
-- Add Java source files under `src/`
-- Add a database schema or SQL initialization script
-- Convert this project to Maven or Gradle for easier dependency management
-- Add validation and security checks for form input
+Your repository is available at:
+
+https://github.com/Piyush-ouch/Airport_management_system.git
+
+---
+
+## ✅ Git Status
+
+This repository is already initialized and connected to GitHub. To update the repository after changes, run:
+
+```bash
+git add .
+git commit -m "Update README and polish project description"
+git push
+```
