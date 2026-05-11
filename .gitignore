@@ -1,0 +1,15 @@
+# Ignore common temp files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Eclipse metadata
+.settings/
+*.classpath
+*.project
+
+# Temporary deployment folders
+tmp/
+logs/
